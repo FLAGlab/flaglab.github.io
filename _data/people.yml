@@ -50,7 +50,7 @@ rm:
 dg:
     id: "dg"
     display_name: "Daniel Gonzalez"
-    image: img/people/fotoDanielGonzalez.jpg
+    image: img/people/fotoDanielGonzalez.png
     webpage: ""
     role: labhead
     bio: Assistant Professor  
