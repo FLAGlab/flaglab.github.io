@@ -12,7 +12,7 @@ order: 4
 
 ## BioInformatics
 
-The Bioinformatics pilar of the FLAGlab focuses on the design new algorithms and tools addressing different bioinformatics problems. Our work is focused around the Next Generation Sequencing Experience Platform ([NGSEP](https://sourceforge.net/p/ngsep/wiki/Home/)).
+The Bioinformatics pillar of the FLAGlab focuses on the design new algorithms and tools addressing different bioinformatics problems. Our work is focused around the Next Generation Sequencing Experience Platform ([NGSEP](https://sourceforge.net/p/ngsep/wiki/Home/)).
 
 #### Get into the code
 
@@ -20,7 +20,7 @@ To check out our current work you can go to our dedicated [github repositories](
 
 ## Algorithms
 
-The algorithms pilar of the FLAG lab is centered on the analysis, design, and development of exact and approximated algorithms and data structures to address the complex computational problems posed by the increasing volume and interconection of data.
+The algorithms pillar of the FLAG lab is centered on the analysis, design, and development of exact and approximated algorithms and data structures to address the complex computational problems posed by the increasing volume and interconnection of data.
 
 ### Competitive Programming
 

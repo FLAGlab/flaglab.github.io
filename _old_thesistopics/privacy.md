@@ -10,7 +10,7 @@ file: privacy
 
 ### Context
 
-There are over 2 billion websites with over 150 thousand more websites being added daily. These websites are of all types and purpuses, and this being the internet, there is no shortage of malicious websites out to get you (and your information). However, many of these sites are not evil hacker sites as you would imagine. "Respectable" sites may use interesting loopholes in their privacy policy agreements to manipulate your data in a way usually undesired by you.
+There are over 2 billion websites with over 150 thousand more websites being added daily. These websites are of all types and purposes, and this being the internet, there is no shortage of malicious websites out to get you (and your information). However, many of these sites are not evil hacker sites as you would imagine. "Respectable" sites may use interesting loopholes in their privacy policy agreements to manipulate your data in a way usually undesired by you.
 
 ### Project proposal
 

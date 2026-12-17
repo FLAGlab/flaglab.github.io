@@ -11,7 +11,7 @@ layout: default
 
 ### Context
 
-Reinforcement Learning (RL) and in particular Deep Reinforcement Learning (DeepRL) are popular learning techniques. given the complexity and  high dimentionality of such systems makes it difficult to provide any assurences about the system behavior. Moreover, given that most of the responsibility of the behavior is delegated to the neural network, which is a black box for programmers, evaluating and testing the algorithms is not transparent.
+Reinforcement Learning (RL) and in particular Deep Reinforcement Learning (DeepRL) are popular learning techniques. given the complexity and  high dimensionality of such systems makes it difficult to provide any assurances about the system behavior. Moreover, given that most of the responsibility of the behavior is delegated to the neural network, which is a black box for programmers, evaluating and testing the algorithms is not transparent.
 
 ### Project proposal
 
@@ -19,9 +19,9 @@ In this project we propose to build a testing framework for RL algorithms. The i
 
 ### Implementation plan
 
-To generate the testing fraemwork for DeepRL we will take inspiration from existing testing approaches for RL or general Deep Neuran Network ML algorithms. based on these approaches, we will build a unifying theory to allow us to test different properties over a range of DeepRL algorithms.
+To generate the testing framework for DeepRL we will take inspiration from existing testing approaches for RL or general Deep Neuran Network ML algorithms. based on these approaches, we will build a unifying theory to allow us to test different properties over a range of DeepRL algorithms.
 
-Initially, we will evaluate the appropriateness of existing techniques on DeepRL algorithms. Then based on the imposibilities of the tecniques, we will propose extensions over the theory to  cover as many algorithms possible, and as many system properties as possible.
+Initially, we will evaluate the appropriateness of existing techniques on DeepRL algorithms. Then based on the impossibilities of the techniques, we will propose extensions over the theory to  cover as many algorithms possible, and as many system properties as possible.
 
 
 ### Contact

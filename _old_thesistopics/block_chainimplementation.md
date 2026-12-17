@@ -12,7 +12,7 @@ file: block_chainimplementation
 
 Blockchain [2] is the biggest hypework in computer science at the moment. Yet nobody knows what it is, let alone how to use them, when to use them, or in which situations to use them. That said, blockchain is pretty useless outside of bitcoin 5 years ago; today ..... not so much.
 
-More over, using a computer scientist hat, any third semester student can easily see that a blockchain is not ideal. Who was the genious that thought of having a distributed data structure in which each node has a pointer to all the previous nodes... well done.
+More over, using a computer scientist hat, any third semester student can easily see that a blockchain is not ideal. Who was the genius that thought of having a distributed data structure in which each node has a pointer to all the previous nodes... well done.
 
 How about all those security features blockchain promises? Well they are still relevant, and is not the worst idea in the world, just the worst implementation. So we can do better.
 

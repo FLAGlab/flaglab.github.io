@@ -20,9 +20,9 @@ In this project we want to explore the development of such a debugger for the Ko
 
 ### Implementation plan
 
-To build a back-in-time debugger, one of the available techniques is to use continuations [4]. Continuations let you capture the state of a program at any point in the computation, which then can be restored at anyother point. This technique can be used to define explicit and implicit time points [5], to which the system can go back to. In fact, part of the implementation plan, is to replicate the model of Delorean [5] applied in the context of Kotlin.
+To build a back-in-time debugger, one of the available techniques is to use continuations [4]. Continuations let you capture the state of a program at any point in the computation, which then can be restored at any other point. This technique can be used to define explicit and implicit time points [5], to which the system can go back to. In fact, part of the implementation plan, is to replicate the model of Delorean [5] applied in the context of Kotlin.
 
-The second part of the implementation plan is to explore different graphical interfaces to ease the navigation of code throught the execution time. In particular, the tool will allow developers to the specify variables/functions in the program to record their change history, to observer the evolutions of its values.
+The second part of the implementation plan is to explore different graphical interfaces to ease the navigation of code through the execution time. In particular, the tool will allow developers to the specify variables/functions in the program to record their change history, to observer the evolutions of its values.
 
 ### Background and Literature
 

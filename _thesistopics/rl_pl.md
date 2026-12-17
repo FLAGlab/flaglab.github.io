@@ -11,7 +11,7 @@ layout: default
 
 ### Context
 
-The AI hype is starting to find its limits. A reason for these limits comes from the lack of appropriate programming models to represent and express the concepts of learning algorithms. One example of this appears in Reinforcement Learning (RL) programs, which often lack the standards and quality od regular software projets.
+The AI hype is starting to find its limits. A reason for these limits comes from the lack of appropriate programming models to represent and express the concepts of learning algorithms. One example of this appears in Reinforcement Learning (RL) programs, which often lack the standards and quality of regular software projects.
 
 This problem arises, in part, from the poor tools to express and represent the programs built using RL techniques.
 

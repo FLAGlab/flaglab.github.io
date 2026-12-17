@@ -32,7 +32,7 @@ The implementation of this thesis is thought out to be between multiple students
 
 ### Implementation plan
 
-The implementation plan for the projec consists on:
+The implementation plan for the project consists on:
 
 1. Initial task identifying state-of-the-art algorithms to solve the problem
 1. Creation/extraction of a data set

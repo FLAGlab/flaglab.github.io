@@ -15,7 +15,7 @@ Algebraic geometry studies the zeros of polynomials. Computational algebraic geo
 
 ### Project proposal
 
-There are different tools for computational algebraic geometry, mostly spacialized for a particular typology of problems. We want to focus on the specific use of homotopies [3] to solve algebraic geometry problems. This, will be used as the introduction of a new module into a mathematical programming language (e.g., Julia). The implementation of the module will then be used to solve algebraic geometry problems, evaluated against state-of-the-art tools.
+There are different tools for computational algebraic geometry, mostly specialized for a particular typology of problems. We want to focus on the specific use of homotopies [3] to solve algebraic geometry problems. This, will be used as the introduction of a new module into a mathematical programming language (e.g., Julia). The implementation of the module will then be used to solve algebraic geometry problems, evaluated against state-of-the-art tools.
 
 ### Implementation plan
 

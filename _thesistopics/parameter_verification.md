@@ -13,7 +13,7 @@ layout: default
 
 Programming is hard.
 
-There are two paths to help in descovering if programs actually behave as intended. First, there is validation, to state a program works under certain tested scenarios. Validation is generally the result of program testing or proof of concept applications. While validation works well, it does not provide any assurances about the program's behavior. To deal with these situations, there is verification. Verification comos from a formal mathematical proof demonstraiting without a doubt that a program satisfies a given property.
+There are two paths to help in discovering if programs actually behave as intended. First, there is validation, to state a program works under certain tested scenarios. Validation is generally the result of program testing or proof of concept applications. While validation works well, it does not provide any assurances about the program's behavior. To deal with these situations, there is verification. Verification comos from a formal mathematical proof demonstraiting without a doubt that a program satisfies a given property.
 
 Doing formal proofs for software behavior is contraintuitive. However, we can develop proofs as if we are writing programs through verification languages like Athena [1].
 
@@ -27,7 +27,7 @@ With this project we want to create an Athena specification of the pass-by-move 
 
 ### Implementation plan
 
-The implementation of the thesis will be developped in the Athena programming language, to verify explicitly the characteristics of Elixir actors. The implementation will require to:
+The implementation of the thesis will be developed in the Athena programming language, to verify explicitly the characteristics of Elixir actors. The implementation will require to:
 
 1. Study formal proofs and the Athena language
 2. Get familiarized with Elixir

@@ -10,7 +10,7 @@ file: static_analysis
 
 ### Context
 
-Automated maintenance and program comprehention are the most challenging and time-consuming tasks in software engineering development. To address such challenges different static analysis and automated validation techniques have been proposed. This project is based on the use, and experimentation of novel static analysis techniques for the evaluation of programs targeting mobile platforms.
+Automated maintenance and program comprehension are the most challenging and time-consuming tasks in software engineering development. To address such challenges different static analysis and automated validation techniques have been proposed. This project is based on the use, and experimentation of novel static analysis techniques for the evaluation of programs targeting mobile platforms.
 
 ### Project proposal
 

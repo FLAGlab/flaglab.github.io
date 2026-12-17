@@ -11,7 +11,7 @@ layout: default
 
 ### Context
 
-Many processes in logiscs are managed manually and solved empirically or through the use of heuristics. In the area of AI, many of the processes could be automized/improved through AI algorithms. In particualr we are interested in exploring the use of Reinforcement Learning (RL) algorithms to fullfil such purpose.
+Many processes in logiscs are managed manually and solved empirically or through the use of heuristics. In the area of AI, many of the processes could be automized/improved through AI algorithms. In particular we are interested in exploring the use of Reinforcement Learning (RL) algorithms to fullfil such purpose.
 
 ### Project proposal
 
@@ -23,12 +23,12 @@ The validation plan of the thesis will take place using real-world datasets.
 
 ### Implementation plan
 
-The implementation of this work will be based on the development of DQN-based algorithms to find a solutiion for the problem
+The implementation of this work will be based on the development of DQN-based algorithms to find a solution for the problem
 
 ### Background and Literature
 
 - RL
-- Logsitics
+- Logistics
 
 ### Contact
 

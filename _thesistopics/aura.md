@@ -22,7 +22,7 @@ With this thesis proposal you will be able to work in one of several topics to i
 - Fullfill complex tasks (pack elements, fetch elements)
 - Evolving behavior and transferable behavior for different tasks
 - Capability evaluation between multiple systems
-- Conciousness transfer between heterogeneous robotic environments
+- Consciousness transfer between heterogeneous robotic environments
 
 ### Implementation plan
 

@@ -14,7 +14,7 @@ Transport systems are examples of large multi-agent systems exhibiting complex i
 
 ### Project proposal
 
-In this project you will implement a large functinal transport management system, taking into account the behavior of users and buses, and allowing for the detection of alerts to abnormal behavior in the system.
+In this project you will implement a large functional transport management system, taking into account the behavior of users and buses, and allowing for the detection of alerts to abnormal behavior in the system.
 
 ### Implementation plan
 

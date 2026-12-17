@@ -15,9 +15,9 @@ Large software projects use different third-party libraries within their develop
 
 ### Project proposal
 
-In order to reduce run-time erros that may present through the execution of a service/function not currently available at run time, the purpose of this project is to implement an integrity analysis [1] for JavaScript. The idea of ​​this type of analysis is based on the construction of the point-to analysis [2], together with techniques of identification of accesses and modifications to the attributes of objects.
+In order to reduce run-time errors that may present through the execution of a service/function not currently available at run time, the purpose of this project is to implement an integrity analysis [1] for JavaScript. The idea of ​​this type of analysis is based on the construction of the point-to analysis [2], together with techniques of identification of accesses and modifications to the attributes of objects.
 
-Furthermore, we want to apply such techniques for a type of dynamic languages, Context-oriented programming (COP) languages [3], in which particular functions/atributes of an object may appear/disappear unannounced.
+Furthermore, we want to apply such techniques for a type of dynamic languages, Context-oriented programming (COP) languages [3], in which particular functions/attributes of an object may appear/disappear unannounced.
 
 ### Implementation plan
 

@@ -11,7 +11,7 @@ layout: default
 
 ### Context
 
-A lot of the software development now a days is moving towards mobile. However, the tools and quality assurances practices have not move at par with the increasing codebases. As a result, the type of analyses that exist targeted to mobile platforms is limited. Even more, the different platforms and programming languages for mobile development make it more complicated to build  analysis tools for mobile programs.
+A lot of the software development nowadays is moving towards mobile. However, the tools and quality assurances practices have not move at par with the increasing codebases. As a result, the type of analyses that exist targeted to mobile platforms is limited. Even more, the different platforms and programming languages for mobile development make it more complicated to build  analysis tools for mobile programs.
 
 To counter this, we can use the grammar rules of the programming language, build a parser that can recognize any program written in the language, and using the parser build an appropriate structure (e.g., AST) to analyze the program.
 
@@ -30,8 +30,8 @@ The objective of this project is to define the grammar and parser that extends t
 1. Study the ANTLR 4 specification [1]
 2. Study the mobile language grammar specification (Kotlin, Swift, or Dart)
 3. Study the programmatic aspects UI development or the language (google toolkit, SwiftUI, Dart)
-4. Extend the langauge grammar using ANTLR to include UI features
-5. Evaluate the grammar extension generatign an effective parser for Swift
+4. Extend the language grammar using ANTLR to include UI features
+5. Evaluate the grammar extension generating an effective parser for Swift
 6. Generate a corpus of example UI features to evaluate
 7. Evaluate the generated parser using the corpus of mobile features
 

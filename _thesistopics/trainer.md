@@ -10,7 +10,7 @@ file: trainer
 
 ### Context
 
-Competitive programming conssist in the resulution of problems using differnt algorithmic techniques. Competitions usually strive to promptly find problem solutions that are general (to the problem specification), and of quality (with respect to the algorithmic complexity). To do this, one must practice in different areas, such as algorithmic theory, algorithm development, and complexity as well as in problem-solution identification, and fast coding.
+Competitive programming consist in the resolution of problems using different algorithmic techniques. Competitions usually strive to promptly find problem solutions that are general (to the problem specification), and of quality (with respect to the algorithmic complexity). To do this, one must practice in different areas, such as algorithmic theory, algorithm development, and complexity as well as in problem-solution identification, and fast coding.
 
 ### Project proposal
 

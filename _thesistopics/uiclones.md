@@ -11,9 +11,9 @@ layout: default
 
 ### Context
 
-One of the commmon problems in mobile developping is the replication of applications in the different existing platforms (famously iOS and Android). Usually development teams are faced with the decision of keeping two code bases (managed by two development teams) or using code generation frameworks, to deliver applications for all mobile platforms.
+One of the common problems in mobile developing is the replication of applications in the different existing platforms (famously iOS and Android). Usually development teams are faced with the decision of keeping two code bases (managed by two development teams) or using code generation frameworks, to deliver applications for all mobile platforms.
 
-There are two problems with maintaining different code bases for the different platforms. First, developers need to ensure that the features in each of the platforms are equivalent. Second, the knowledge of bugfixes in one platform, needs to be transfered to the other platforms.
+There are two problems with maintaining different code bases for the different platforms. First, developers need to ensure that the features in each of the platforms are equivalent. Second, the knowledge of bugfixes in one platform, needs to be transferred to the other platforms.
 
 ### Project proposal
 

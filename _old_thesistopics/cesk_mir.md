@@ -13,7 +13,7 @@ The Rust programming language intends to provide a memory safe alternative to C 
 
 When compiling code in Rust, the code is transformed into several internal representations: [2]
 - First, the code is transformed to a high-level intermediate representation (HIR) where some parsing and desugaring is done
-- Second, the code is transformed to a mid-level intermediate represenation (MIR) which is a simple language with a continuation-passing syntax style.
+- Second, the code is transformed to a mid-level intermediate representation (MIR) which is a simple language with a continuation-passing syntax style.
 - Third, the code ins transformed into the LLVM intermediate representation and then is compiled by LLVM.
 
 To improve the ergonomics of the language, certain modifications must be done to the manipulations of the internal representations of the language, in particular is necessary to unify expressions of the MIR. However, MIR is a rich, imperative language [3] and as such, traditional methods for unification used in functional and declarative languages will not work here, proper unification requires more advanced techniques.
@@ -22,7 +22,7 @@ To improve the ergonomics of the language, certain modifications must be done to
 This thesis will be based around two central candidates to solve the unification problem: Writing a MIR interpreter based on a CESK machine ,[4] or implement a value state dependency graph representation [5] for the MIR. After deciding which representation is better suited for the problem, traditional unification over such representation should be easily implementable. 
 
 ### Implementation plan
-The implemetation of the representation and unification algorithms should go as follows:
+The implementation of the representation and unification algorithms should go as follows:
 - Study both the advantages and disadvantages in terms of performance of using CESK machines and VSDG representations.
 - Select the better candidate an implement an algorithm to transform the MIR into such representation.
 - Implement a traditional unification algorithm.

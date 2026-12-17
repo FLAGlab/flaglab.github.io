@@ -10,11 +10,11 @@ file:
 
 ### Context
 
-Work stealing [1] is a common technique sused in prallel computing to take advantage of node or processes that are idle. Whenever a process becomes idle, because it has finished its work, rather than waiting for other processes to finish, it can reduce teh wait time by taking up some of the tasks assign to other processes. The overall objective of this technique is to speed-up program execution. Taking into account this objective, game theory strategies [2] could be applied as a work-stealing technique, in which the overall behavior of the system is guaranteed by the stealing decisions taken by processors.
+Work stealing [1] is a common technique used in parallel computing to take advantage of node or processes that are idle. Whenever a process becomes idle, because it has finished its work, rather than waiting for other processes to finish, it can reduce teh wait time by taking up some of the tasks assign to other processes. The overall objective of this technique is to speed-up program execution. Taking into account this objective, game theory strategies [2] could be applied as a work-stealing technique, in which the overall behavior of the system is guaranteed by the stealing decisions taken by processors.
 
 ### Project proposal
 
-This prject will explore game theory strategies that maximize the well being for all processes (in terms of their idle and active times) as a means to speed-up parallel computation. In this project we will explore different application domains in which the proposed work-stealing techniques are beneficial.
+This project will explore game theory strategies that maximize the well being for all processes (in terms of their idle and active times) as a means to speed-up parallel computation. In this project we will explore different application domains in which the proposed work-stealing techniques are beneficial.
 
 ### Implementation plan
 

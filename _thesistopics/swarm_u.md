@@ -15,7 +15,7 @@ Swarm behavior systems involves creating systems that mimic the collective behav
 
 ### Project proposal
 
-In this thesis we will explore teh communication aspect of swarm environments in heterogeneous application environments, that is, the exploration of diverse distributed algorithms in swarm environments so that members of the swarm have different responsabilities and capabilities, that can changes as the result of communication, or even be transfered between the members to better suited members.
+In this thesis we will explore teh communication aspect of swarm environments in heterogeneous application environments, that is, the exploration of diverse distributed algorithms in swarm environments so that members of the swarm have different responsibilities and capabilities, that can changes as the result of communication, or even be transferred between the members to better suited members.
 
 ### Implementation plan
 

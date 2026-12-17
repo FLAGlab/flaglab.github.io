@@ -15,7 +15,7 @@ In the context of the interdiciplinary group on robotics, we want to look into t
 
 ### Project proposal
 
-The objective of this project is to completely re-design the architecture used for the control's API of the Pepper robot project. The current architecuter is a mix of components implemented using different technologies loosly integrated. With the new design we hope to re-implement existing components in a single technological base, and to bypass unnecesary modules in order to increase the quality of the system, improve its performance, and implement new functionality.
+The objective of this project is to completely re-design the architecture used for the control's API of the Pepper robot project. The current architecuter is a mix of components implemented using different technologies loosely integrated. With the new design we hope to re-implement existing components in a single technological base, and to bypass unnecessary modules in order to increase the quality of the system, improve its performance, and implement new functionality.
 
 ### Implementation plan
 

@@ -15,7 +15,7 @@ Companies are faced with the problem of rapid development, having to release new
 
 ### Project proposal
 
-In this project we want to analize and implement tools to support DevOps processes, evaluating the benifits of adopting these practices for development companies. Additionally, we will evaluate how tools and processes must scale as companies do over time.
+In this project we want to analize and implement tools to support DevOps processes, evaluating the benefits of adopting these practices for development companies. Additionally, we will evaluate how tools and processes must scale as companies do over time.
 
 ### Implementation plan
 

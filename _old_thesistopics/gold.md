@@ -22,7 +22,7 @@ We will revive Gold implementing as an internal DSL of the the Scala programming
 On top of the technical work, the thesis development will (ideally) be accompanied with the specification of the language semantics to prove different properties about the language and its computability.
 
 ### Implementation plan
-This project will be based on the implementations of Gold as an internal DSL in the Scala programming language. To do this, you will have to follow these stepes.
+This project will be based on the implementations of Gold as an internal DSL in the Scala programming language. To do this, you will have to follow these steps.
 1. Get familiar with Scala and DSL definitions in Scala
 2. Port the basic ideas of the data structures and algorithms currently implemented in GOLD to the new DSL
 3. Extend GOLD with new features to ease the development of automata nad Turing machines

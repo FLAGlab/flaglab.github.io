@@ -23,7 +23,7 @@ Additionally, we are interested on the development and optimization of new Quant
 
 We follow closely the NIST, its contests, and the brand new research that gets published in the area. We are currently working on both proposing new crypto systems and evaluating the security of existing cryptosystems from two perspective, Coding Theory and Lattices.
 
-We continiously work with allies in crypto analysis and other areas of cryptography.
+We continuously work with allies in crypto analysis and other areas of cryptography.
 
 ### Quantum Computing
 

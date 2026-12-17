@@ -3,7 +3,7 @@ title: Swarm behavior
 period: 2025 
 level: master
 area: ai
-abstract: Exploration of swarm behavior algorithms in distirbuted (robotic systems)
+abstract: Exploration of swarm behavior algorithms in distributed (robotic systems)
 people: Nicolas Cardozo
 file: swarm
 layout: default
@@ -15,7 +15,7 @@ Swarm behavior systems involves creating systems that mimic the collective behav
 
 ### Project proposal
 
-In this thesis we will explore swarm behavior algorithms in heterogeneous application environments, that is, the exploration of swarm systems in which the members of the swarm have different responsabilities and capabilities, as well as environments in which the capabilities between members can be exchanged, shared, or given.
+In this thesis we will explore swarm behavior algorithms in heterogeneous application environments, that is, the exploration of swarm systems in which the members of the swarm have different responsibilities and capabilities, as well as environments in which the capabilities between members can be exchanged, shared, or given.
 
 ### Implementation plan
 

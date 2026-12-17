@@ -3,7 +3,7 @@ title: Professor Slacker
 period: 2021
 level: undergrad 
 area: ai
-abstract: Implement a slack bot to help beginer programmers to solve python programming questions
+abstract: Implement a slack bot to help beginner programmers to solve python programming questions
 people: Nicolas Cardozo, Mario Sanchez 
 file: slack_programmer
 ---
