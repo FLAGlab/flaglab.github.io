@@ -27,9 +27,9 @@ The objective of this project is to define the grammar for the lattests specific
 1. Study the ANTLR 4 specification
 2. Study the Swift 5 language reference
 3. Define the Swift grammar using ANTLR
-4. Evaluate the grammar generatign an effective parser for Swift
+4. Evaluate the grammar generating an effective parser for Swift
 5. Generate a corpus of mobile applications built using Swift
-6. Evaluate the generated parser using different mobile applications developped in Swift
+6. Evaluate the generated parser using different mobile applications developed in Swift
 
 ### Background and Literature
 

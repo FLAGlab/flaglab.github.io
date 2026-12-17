@@ -9,7 +9,7 @@ file: copnide_ncardozo
 ---
 
 ### Context
-Program development still uses an abstraction created for typewriters. However, now a days, programming so much more sofisticated than simple text based interactions. Different programming paradigms and models require novel ways to think and express programs in such a way that the program construction task is eased. 
+Program development still uses an abstraction created for typewriters. However, nowadays, programming is so much more sophisticated than simple text based interactions. Different programming paradigms and models require novel ways to think and express programs in such a way that the program construction task is eased.
 
 ### Project proposal
 The FLAG lab is working on the development of the Context-oriented programming paradigm, and with it different programming models.

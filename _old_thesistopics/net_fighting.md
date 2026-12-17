@@ -11,7 +11,7 @@ layout: default
 
 ### Context
 
-One of the many successes of Reinforcement Learing (RL) is the development of agents optimize for games, and in particular to play Atari games. Many different algorithms, plain and deep, exist for clasic games like packman or Mario Bros.
+One of the many successes of Reinforcement Learning (RL) is the development of agents optimize for games, and in particular to play Atari games. Many different algorithms, plain and deep, exist for classic games like Pac-Man or Mario Bros.
 
 However, the exploration of RL algorithms for more modern and arguably complex has not yet been widely explored.
 

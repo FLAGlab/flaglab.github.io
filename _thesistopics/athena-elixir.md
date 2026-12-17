@@ -11,14 +11,14 @@ layout: default
 
 ### Context
 
-Distributed programming increases the level of complexity of software systems, given the temporal and physical distribution. Communication between program entities becomes a hard problem to solve due to the contunuous disconenction.
+Distributed programming increases the level of complexity of software systems, given the temporal and physical distribution. Communication between program entities becomes a hard problem to solve due to the continuous disconnection.
 
-The new layer of complexity adds fragility to the system, as assuring properties about its behavior becomes more challenging, or is not done at all. Common validation techniques, as testing are not enough to validate the system behavior, as reproducing bugs and disruptions is difficult. Verification of the system is often not done given that is time consuming, and it requieres to leave the programming environment, often generating a mismatch in the abstraction level.
+The new layer of complexity adds fragility to the system, as assuring properties about its behavior becomes more challenging, or is not done at all. Common validation techniques, as testing are not enough to validate the system behavior, as reproducing bugs and disruptions is difficult. Verification of the system is often not done given that is time consuming, and it requires to leave the programming environment, often generating a mismatch in the abstraction level.
 
 ### Project proposal
 
 In this thesis we are want to develop a language bridge between a distributed programming language, and a verification language (Elixir [2] and Athena [1], respectively), creating a casual connection between them.
-The effect of this conenction is that it is now posible to define proofs that are naturally translate to working code and vise-versa.As a consequence, it will be possible to verify the behavior of of distributed programs directly at development time, reducing the verification cost, and completely eliminating the abstraction mismatch between languages
+The effect of this connection is that it is now possible to define proofs that are naturally translate to working code and vise-versa.As a consequence, it will be possible to verify the behavior of of distributed programs directly at development time, reducing the verification cost, and completely eliminating the abstraction mismatch between languages
 
 ### Implementation plan
 

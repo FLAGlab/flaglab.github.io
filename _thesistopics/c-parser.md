@@ -12,7 +12,7 @@ file: c-parser
 
 Parsing is the first step in the analysis of programming languages. For example, to analyze the quality of software systems or to perform language transformations.
 
-To perform such analysis we are first require to encode all the grammar rules of the programming language, and then build a parser that, using our defined grammar, can recognize any program written in the language. Parsers return a tree like structure, we will be a specifc kind of tree called eCST [1] that is then use as input for our desired translation tool.
+To perform such analysis we are first require to encode all the grammar rules of the programming language, and then build a parser that, using our defined grammar, can recognize any program written in the language. Parsers return a tree like structure, we will be a specific kind of tree called eCST [1] that is then use as input for our desired translation tool.
 
 Thankfully, we do not need to generate full parsers for programming languages, as this task is very complex. We can use existing parser generators, as ANTLR, that, given a grammar, can generate and efficient and correct parser for a language.
 
@@ -27,7 +27,7 @@ The objective of this project is to take the existing grammar definition for C a
 1. Study the ANTLR 4 specification
 2. Review features missed by the existing C ANTLR4 grammar
 3. Extend the C grammar with missing features
-4. Generate correct eCST from concrete programas
+4. Generate correct eCST from concrete programs
 5. Evaluate the generated parser using different C applications with example programs from the past versions (within the last 30 years)
 
 ### Background and Literature

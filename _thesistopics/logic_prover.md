@@ -27,7 +27,7 @@ This project will be based around studying algorithms to decide if a proposition
 
 ### Background and literature
 
-- Introduciton to Algorithms. Tomas H. Cormen, Clara Lee and Erica Lin, 2005
+- Introduction to Algorithms. Tomas H. Cormen, Clara Lee and Erica Lin, 2005
 - Computational complexity: A modern approach. Sanjeev Arora and Boaz Barak, 2007
 
 ### Contact

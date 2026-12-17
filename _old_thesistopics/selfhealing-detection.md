@@ -11,7 +11,7 @@ layout: default
 
 ### Context
 
-The estimated cost of maintenance due to software disruptions is over 59 billion per year, which constitutes 60% of the total cost of software projects. Use of validation and verification techniques can reduce maintenance costs down to 23%. Such costs can be further reduced thorugh the automation of software repair tasks. Therefore, with this project we want to further reduce maintenance costs by going beyond existing techniques which target anticipated disruptions, and investigate how to autonomously heal unanticipated disruptions in software systems.
+The estimated cost of maintenance due to software disruptions is over 59 billion per year, which constitutes 60% of the total cost of software projects. Use of validation and verification techniques can reduce maintenance costs down to 23%. Such costs can be further reduced through the automation of software repair tasks. Therefore, with this project we want to further reduce maintenance costs by going beyond existing techniques which target anticipated disruptions, and investigate how to autonomously heal unanticipated disruptions in software systems.
 
 The area of self-healing systems [1] defines software systems that have the capability to discover, diagnose, and recover from disruptive behavior. In such systems it is possible to identify a given error, and automatically repair it, through a predefined healing path for the given error-state. This mechanism works well for known or anticipated errors, that have a clear path to recovery. Managing unexpected disruptions is more challenging, as the disrruption states are unknown beforehand. As a consequence we must explore ways to manage unexpected disruptions taking place at unanticipated states.
 
@@ -27,7 +27,7 @@ Through the unique combination of COP and RL this novel approach will be used to
 
 ### Implementation plan
 
-In particularm the work of this theis will focus on the first step in this process. Detecting disruptive behavior to unknown situations. Common techniques to detect disruptions in software systems include the identification of node failures or log monitoring. The student will work on extending detection techniques to go beyond the identification of particular nodes or monitoring execution logs, to extract specific program states and lift them as execution contexts to introduce specialized behavior dynamically [3]. The challenge to address in this phase lies in how to identify disruption states, when multiple recovery action sequences can be applied.
+In particular the work of this thesis will focus on the first step in this process. Detecting disruptive behavior to unknown situations. Common techniques to detect disruptions in software systems include the identification of node failures or log monitoring. The student will work on extending detection techniques to go beyond the identification of particular nodes or monitoring execution logs, to extract specific program states and lift them as execution contexts to introduce specialized behavior dynamically [3]. The challenge to address in this phase lies in how to identify disruption states, when multiple recovery action sequences can be applied.
 
 ### Background and Literature
 

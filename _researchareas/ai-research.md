@@ -18,9 +18,9 @@ layout: areas
 order: 2
 ---
 
-The Artificial Intelligence (AI) and Machine Learning (ML) research pillar at the FLAG lab, focuses in the development of cutting edge fundamental reserach approaches for the advancement of this important domain.
+The Artificial Intelligence (AI) and Machine Learning (ML) research pillar at the FLAG lab, focuses in the development of cutting edge fundamental research approaches for the advancement of this important domain.
 Furthermore, we are interested in the intersection of AI and Machine Learning with other disciplines in the domain of computer science such as recommender systems, smart cities, and the Internet of Things, to mention a few.
-These approaches are applied in a variety of domains including technology enchanced learning, software verification, and programming languages.
+These approaches are applied in a variety of domains including technology enhanced learning, software verification, and programming languages.
 
 ### Natural Language Processing
 
@@ -28,7 +28,7 @@ Development of NLP and Large Language Models (LLMs) at FLAG lab is divided into 
 
 1. Working on memory models to improve the agent reasoning across sessions, as well as the incorporation of new knowledge that can be effectively exploited by agents.
 
-1. Developing explainability techniques to help undesrtand the internal reasoning process of agents and the reasons why certain decisions are taking.
+1. Developing explainability techniques to help understand the internal reasoning process of agents and the reasons why certain decisions are taken.
 
 1. Evaluation of LLMs and their role for software development.
 

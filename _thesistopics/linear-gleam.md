@@ -27,7 +27,7 @@ The implementation plan for this project is:
 
 1. Understand the theory of linear types
 2. Get familiar with Gleam
-3. Extend Gleam to incorportate linear types
+3. Extend Gleam to incorporate linear types
 4. Build a quantum application using the linear types extension of Gleam
 
 ### Background and Literature

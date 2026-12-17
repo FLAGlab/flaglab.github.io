@@ -3,14 +3,14 @@ title: Intermediate language for airplane systems
 period: 2022
 level: undergrad
 area: pil
-abstract: Implement an intemediate language to reason about airplane programs
+abstract: Implement an intermediate language to reason about airplane programs
 people: Nicolas Cardozo
 file: intermediate
 ---
 
 ### Context
 
-Like must modern systems, airplanes are managed by software. Normally, software in big systems deals with a large amount of variability in its specification and implementation. In particulary, the many components composign the original system might be implemented using different programming techniques and languages. While each individual component is rigorously tested (as airplanes are safety critical systems), testing the system as a whole is more challenging, due to the language barriers.
+Like most modern systems, airplanes are managed by software. Normally, software in big systems deals with a large amount of variability in its specification and implementation. In particular, the many components composing the original system might be implemented using different programming techniques and languages. While each individual component is rigorously tested (as airplanes are safety critical systems), testing the system as a whole is more challenging, due to the language barriers.
 
 ### Project proposal
 

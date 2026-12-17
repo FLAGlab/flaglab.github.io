@@ -11,7 +11,7 @@ file: sosa
 ### Context
 
 Polling companies are tasked with collecting information for different purposes, such as political polls, sensus surveys, or market sureveys.
-Normally, these polls are executed manually, where an interviwer is task with asking a set of questions to an assigned section of the population.
+Normally, these polls are executed manually, where an interviewer is tasked with asking a set of questions to an assigned section of the population.
 
 ### Project proposal
 

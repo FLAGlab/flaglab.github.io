@@ -3,7 +3,7 @@ title: TinyML
 period: 2026
 level: undergrad
 area: ai 
-abstract:Exploring tinyML algorithmms, models and capabilities in different constrained devices
+abstract: Exploring tinyML algorithms, models and capabilities in different constrained devices
 people: Nicolas Cardozo
 file: tinyml
 layout: default
@@ -13,13 +13,13 @@ layout: default
 
 ML is awesome!....
 
-Unfortunately all of its might is becomming more and more unreachable only available for evry large companies with incredible computing and storage capabilities, leaving us average joes out of the loop.
+Unfortunately all of its might is becoming more and more unreachable, only available to very large companies with incredible computing and storage capabilities, leaving us average joes out of the loop.
 
 But fear not, we're gonna solve that problem
 
 ### Project proposal
 
-TinyML has become quite popular over the last couple of year as an alternative to enable powerfull ML capabilities in contrained computing capabilities. The idea of this thesis is to explore, evaluate, and push the state of the art in tinyML algorithms to use them in IoT scenarios and devices.
+TinyML has become quite popular over the last couple of years as an alternative to enable powerful ML capabilities in constrained computing capabilities. The idea of this thesis is to explore, evaluate, and push the state of the art in tinyML algorithms to use them in IoT scenarios and devices.
 
 ### Implementation plan
 

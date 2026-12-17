@@ -11,13 +11,13 @@ layout: default
 
 ### Context
 
-Software systems are becoming more heterogeneous with respect to their code base. Aditionally, the translation of systems into different codebases is not uncomon. To coope with the incresing complexity, understanding, and translation of multi-language software systems, it is required to generate the tools to manage and analyze such systems.
+Software systems are becoming more heterogeneous with respect to their code base. Additionally, the translation of systems into different codebases is not uncommon. To cope with the increasing complexity, understanding, and translation of multi-language software systems, it is required to generate the tools to manage and analyze such systems.
 
 One possible approach to develop multi-language analysis tools is through the abstraction of the languages into an representation where the syntactic details are hidden away, and keep the structural and software quality attributes of the system.
 
 ### Project proposal
 
-In this project, we want to propose a multi-language program analysis tool based on Voronoi diagrams [1]. The objetive of the tool is to analyze programs developed in different programming languages to assess their similarities and differences. Additionally, the tool will evaluate the system's evolution with two purposes, tracking feature divergence, and identidying the effect of refactorings on software systems as linear transformations tranferable across languages.
+In this project, we want to propose a multi-language program analysis tool based on Voronoi diagrams [1]. The objective of the tool is to analyze programs developed in different programming languages to assess their similarities and differences. Additionally, the tool will evaluate the system's evolution with two purposes, tracking feature divergence, and identifying the effect of refactorings on software systems as linear transformations tranferable across languages.
 
 ### Implementation plan
 

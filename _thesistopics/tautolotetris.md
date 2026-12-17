@@ -14,11 +14,11 @@ Getting a grasp of propositional logic formula manipulation [1] is usually a cha
 
 ### Project proposal
 
-The game is similar to tetris, where different propositional letters (e.g., p, q, r, s) and connectors (e.g., or, and, implication) are presented to the player to organize. If the resulting propositions can be reduced to a simpler proposition, then the reduction takes plase. If the propositions reduce to a tautology, then they disappear from the board. If the constructed formulas do not reduce, they start to accumulate on the board. The game is finished when the propositions reach the limit of the board.
+The game is similar to tetris, where different propositional letters (e.g., p, q, r, s) and connectors (e.g., or, and, implication) are presented to the player to organize. If the resulting propositions can be reduced to a simpler proposition, then the reduction takes place. If the propositions reduce to a tautology, then they disappear from the board. If the constructed formulas do not reduce, they start to accumulate on the board. The game is finished when the propositions reach the limit of the board.
 
 ### Implementation plan
 
-The project consists in developpping the game and its interaction. The game implementation can be done either on a web or mobile platform
+The project consists in developing the game and its interaction. The game implementation can be done either on a web or mobile platform
 
 ### Background and Literature
 

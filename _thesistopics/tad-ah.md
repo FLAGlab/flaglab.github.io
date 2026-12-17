@@ -10,9 +10,9 @@ file: tad-ah
 
 ### Context
 
-One of the biggest issues in object-oriented software development, causing increased development and maintenance costs, are run-time exceptions. The most common exception found in software development is the famous NullPointerException, in which the program trys to access properties or behavior of a de-referenced object (a null pointer), not being able to execute the desired instruction.
+One of the biggest issues in object-oriented software development, causing increased development and maintenance costs, are run-time exceptions. The most common exception found in software development is the famous NullPointerException, in which the program tries to access properties or behavior of a de-referenced object (a null pointer), not being able to execute the desired instruction.
 
-Over the last couple of years different proposals to diminish NullPointerExceptions, modern programmin languages as Scala, Swift, or Kotlin introduce nullable objects, which replicate the type system lattice, to provide versions of objects that can never be null. Rust, provides ownership concepts to ensure is not possible to access dereferenced objects.
+Over the last couple of years different proposals to diminish NullPointerExceptions, modern programming languages as Scala, Swift, or Kotlin introduce nullable objects, which replicate the type system lattice, to provide versions of objects that can never be null. Rust, provides ownership concepts to ensure is not possible to access dereferenced objects.
 
 ### Project proposal
 

@@ -14,7 +14,7 @@ Information systems are used to manage processes and information in almost every
 
 ### Project proposal
 
-In this project we are going to implement a realiable information an process management system for academic organizations using cutting-edge technology to ensure the reliability of the system. The system must be able to incorporate appointment bookign and scheduling, course registry, and employment exchange, among others.
+In this project we are going to implement a reliable information and process management system for academic organizations using cutting-edge technology to ensure the reliability of the system. The system must be able to incorporate appointment booking and scheduling, course registry, and employment exchange, among others.
 
 
 ### Implementation plan

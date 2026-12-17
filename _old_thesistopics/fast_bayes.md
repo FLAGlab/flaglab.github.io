@@ -24,7 +24,7 @@ Following this, we will reimplement the library using languages known for their 
 
 ### Background and Literature
 
-Knowledge about algorithms' performance is rerquired for this thesis, additional information about the languagees to use is available at:
+Knowledge about algorithms' performance is rerquired for this thesis, additional information about the languages to use is available at:
 
 - [1] <http://rust-lang.org>
 - [2] <https://github.com/carbon-language/carbon-lang>
